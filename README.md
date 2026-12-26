@@ -11,7 +11,7 @@ Portfólio acadêmico de **Roberto Thomás Siqueira dos Santos** — EH013, Univ
 | [Exercícios de lógica em Python](notebooks/exercicios-logica-python.ipynb) | Listas, matrizes, laços, funções, temperatura e precipitação. |
 | [Análise de precipitação em Belo Jardim](notebooks/analise-precipitacao-belo-jardim.ipynb) | Estatística descritiva, eventos de chuva, gráficos temporais, mensais e anuais com Pandas, NumPy e Matplotlib. |
 
-As APS 1 e 2 são trabalhos em coautoria; o crédito dos alunos foi preservado nas digitalizações. Os notebooks foram organizados para o portfólio, sem identificar docentes, sem copiar o tutorial padrão do Colab e sem resultados armazenados. O código das soluções foi preservado.
+As APS 1 e 2 foram desenvolvidas por Roberto Thomás Siqueira dos Santos e Anderson Viana Patriota, em coautoria; os créditos foram preservados nas digitalizações. Os notebooks foram organizados para o portfólio, sem identificar docentes, sem copiar o tutorial padrão do Colab e sem resultados armazenados. O código das soluções foi preservado.
 
 ## Como executar
 
